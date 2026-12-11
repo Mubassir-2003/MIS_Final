@@ -80,3 +80,42 @@ input {
     width: 180px;
     max-width: 100%;
 }
+
+input:focus {
+    outline: none;
+    border-color: #f0ad4e;
+}
+
+/* Buttons */
+.searchButton, .btn-warning {
+    background-color: #f0ad4e;
+    border: none;
+    color: #212529;
+    font-weight: bold;
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+
+.searchButton:hover, .btn-warning:hover {
+    background-color: #e89b2c;
+    color: #212529;
+}
+
+/* Footer */
+footer {
+    background-color: #263238;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: auto;
+    border-top: 4px solid #f0ad4e;
+}
+
+footer h3 {
+    font-weight: bold;
+    color: #f0ad4e;
+}
+
+footer p {
+    font-size: 14px;
+}
