@@ -54,3 +54,29 @@ header p {
     color: #666;
     margin-bottom: 25px;
 }
+
+/* Search Box */
+.searchBox {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Input Fields */
+input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+#searchBox {
+    width: 240px;
+    max-width: 100%;
+}
+
+#resultCount {
+    width: 180px;
+    max-width: 100%;
+}
