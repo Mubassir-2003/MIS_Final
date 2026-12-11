@@ -63,4 +63,46 @@ function display(data, resultCount) {
         oldContent.appendChild(newDiv);
 
     }
+// Show All Button
+if (data.meals.length > resultCount) {
+
+    var buttonDiv = document.createElement("div");
+    buttonDiv.classList.add("col-12", "text-center");
+    buttonDiv.innerHTML = `<button class="btn btn-warning mt-3" onclick="displayAll()"> SHOW ALL </button>`;
+    oldContent.appendChild(buttonDiv);
+
+}
+}
+
+
+// Display All Meals
+function displayAll() {
+
+    var oldContent = document.getElementById("displayArea");
+    oldContent.textContent = "";
+
+    for (var i = 0; i < allMeals.length; i++) {
+
+        var newDiv = document.createElement("div");
+
+        newDiv.classList.add("col-md-6", "col-lg-4");
+
+        newDiv.innerHTML = 
+            `<div class="innerStyle">
+
+                <h3>${allMeals[i].strMeal}</h3>
+                <p>Meal ID: ${allMeals[i].idMeal}</p>
+                <p>Meal Name: ${allMeals[i].strMeal}</p>
+                <p>Meal Title: <b>${allMeals[i].strMeal}</b></p>
+                <img src="${allMeals[i].strMealThumb}"><br>
+                <b>Cooking Instructions:</b>
+                <p>${allMeals[i].strInstructions}</p>
+
+            </div>`;
+
+
+        oldContent.appendChild(newDiv);
+
+    }
+
 }
