@@ -119,3 +119,40 @@ footer h3 {
 footer p {
     font-size: 14px;
 }
+
+/* Meal Cards */
+.innerStyle {
+    background-color: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px lightgray;
+    height: 100%;
+}
+
+.innerStyle h3 {
+    color: #263238;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    border-bottom: 2px solid #f0ad4e;
+    padding-bottom: 12px;
+}
+
+.innerStyle p {
+    text-align: center;
+    line-height: 1.6;
+    color: #555;
+}
+
+.innerStyle img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+/* Cooking Instructions */
+.innerStyle p:last-child {
+    text-align: justify;
+}
