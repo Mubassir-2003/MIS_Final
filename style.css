@@ -32,3 +32,25 @@ header p {
     letter-spacing: 2px;
     margin-bottom: 0;
 }
+
+.searchArea {
+    width: 95%;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.10);
+    text-align: center;
+}
+
+.searchArea h2 {
+    color: #263238;
+    font-weight: bold;
+    font-size: 28px;
+}
+
+.searchArea p {
+    color: #666;
+    margin-bottom: 25px;
+}
