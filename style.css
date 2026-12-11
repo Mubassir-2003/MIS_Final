@@ -156,3 +156,8 @@ footer p {
 .innerStyle p:last-child {
     text-align: justify;
 }
+
+#displayArea {
+    padding: 15px 0 35px;
+    row-gap: 25px;
+}
